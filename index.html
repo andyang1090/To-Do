@@ -64,12 +64,12 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}
 <div class="overlay" id="overlay">
   <form class="modal" id="taskForm">
     <div class="modal-head"><h2 id="modalTitle">新增事项</h2><button type="button" class="close" id="closeModal">×</button></div>
-    <div class="field"><label for="taskName">标题</label><input id="taskName" maxlength="100" placeholder="例如：SC2维修" required></div>
+    <div class="field"><label for="taskName">标题</label><input id="taskName" maxlength="100" required></div>
     <div class="two">
       <div class="field"><label for="taskDate">日期</label><input id="taskDate" type="date" required></div>
       <div class="field"><label for="taskPriority">优先级</label><select id="taskPriority"><option value="high">高</option><option value="medium" selected>中</option><option value="low">低</option></select></div>
     </div>
-    <div class="field"><label for="taskNotes">备注</label><textarea id="taskNotes" maxlength="1000" placeholder="补充细节、地点或提醒…"></textarea></div>
+    <div class="field"><label for="taskNotes">备注</label><textarea id="taskNotes" maxlength="1000"></textarea></div>
     <label class="checkline"><input type="checkbox" id="taskDone"> 已完成</label>
     <div class="modal-actions"><button type="button" class="btn danger small" id="deleteBtn" style="visibility:hidden">删除事项</button><div class="modal-right"><button type="button" class="btn" id="cancelBtn">取消</button><button type="submit" class="btn primary">保存</button></div></div>
   </form>
